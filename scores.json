@@ -1,0 +1,26 @@
+[
+  {
+    "username": "Prakhar",
+    "score": 160,
+    "wpm": 25,
+    "accuracy": 76
+  },
+  {
+    "username": "Jaydev",
+    "score": 210,
+    "wpm": 30,
+    "accuracy": 81
+  },
+  {
+    "username": "Jaydev",
+    "score": 70,
+    "wpm": 15,
+    "accuracy": 58
+  },
+  {
+    "username": "ABC",
+    "score": 210,
+    "wpm": 30,
+    "accuracy": 81
+  }
+]

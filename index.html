@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Fighter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Word Fighter</h1>
+
+        <!-- username screen -->
+        <div id="usernameScreen">
+            <p class="instructions">Enter your callsign to join the fight</p>
+            <input id="usernameInput" placeholder="Your username..." autocomplete="off" maxlength="16">
+            <button id="joinBtn">Join Game</button>
+        </div>
+
+        <!-- game screen, hidden at first -->
+        <div id="gameScreen" class="hidden">
+            <p class="instructions">Type the falling words before they hit the ground!</p>
+
+            <div id="scoreBoard">
+                Player: <span id="playerName"></span> &nbsp;|&nbsp;
+                Score: <span id="score">0</span> &nbsp;|&nbsp;
+                <span id="hearts">❤️❤️❤️❤️❤️</span>
+            </div>
+
+            <div id="gameArea"></div>
+
+            <div class="controls">
+                <input id="inputBox" placeholder="Type here..." autocomplete="off">
+                <button id="startBtn">Start Game</button>
+            </div>
+        </div>
+
+        <!-- game over -->
+        <div id="gameOverScreen" class="hidden">
+            <h2>Game Over</h2>
+            <p id="finalScore"></p>
+
+            <div id="statsBox">
+                <div class="stat-row">
+                    <span>Words Destroyed</span>
+                    <span id="statWrds">0</span>
+                </div>
+                <div class="stat-row">
+                    <span>Typing Speed</span>
+                    <span id="statWpm">-</span>
+                </div>
+                <div class="stat-row">
+                    <span>Accuracy</span>
+                    <span id="statAcc">-</span>
+                </div>
+                <div class="stat-row">
+                    <span>Best Streak</span>
+                    <span id="statStreak">0</span>
+                </div>
+                <div class="stat-row">
+                    <span>Time Survived</span>
+                    <span id="statTime">-</span>
+                </div>
+                <div class="stat-row">
+                    <span>Avg Reaction</span>
+                    <span id="statReaction">-</span>
+                </div>
+            </div>
+
+            <button id="playAgainBtn">Play Again</button>
+        </div>
+
+        <!-- leaderboard -->
+        <div id="leaderboard">
+            <h2>Leaderboard</h2>
+            <ol id="leaderboardList">
+                <li>Loading...</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
